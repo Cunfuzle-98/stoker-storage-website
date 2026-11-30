@@ -134,21 +134,21 @@ If a friend or developer is helping you host the site, connect a custom domain, 
 
 ## 7. How to Edit a Page Later (Using the Pencil Icon)
 
-You do not need special software to update your phone number, business hours, or unit prices after the site is live. You can edit any file directly on GitHub:
+You do not need special software to update your phone number, business hours, or prices after the site is live. You can edit any file directly on GitHub:
 
-### Example: Updating your business info or a unit price
+### Example: Updating your business info or a price
 
 1. Go to your repository on GitHub.
 2. Click the file you want to edit:
    - To change your **business name, phone, email, address, or hours** across the whole site, click **`assets`**, then click **`site-config.js`**.
-   - To change a **monthly unit price**, click **`units.html`**.
+   - To change a **price**, click **`units.html`** (the Spaces & Prices page).
    - To edit your **story** or **FAQ answers**, click **`about.html`** or **`faq.html`**.
 3. Look at the top-right corner of the file preview box and click the **pencil icon** (hovering over it says **Edit this file**).
 4. Click into the text and make your change.
    - *Tip for `site-config.js`:* Only change the words **inside** the quotation marks (`"..."`), and keep the quotes and commas at the end of each line.
-   - *Tip for HTML files:* Only change the visible text between the angle-bracket tags (for example, change `$119 / mo` to `$129 / mo`, leaving `<td>` and `</td>` untouched).
+   - *Tip for HTML files:* Only change the visible text between the angle-bracket tags (for example, change `$40 / month` to `$45 / month`, leaving `<td>` and `</td>` untouched).
 5. When you are done, click the green **Commit changes...** button in the top-right corner.
-6. A pop-up asks for a short commit message — type what you changed (for example, `Update office hours` or `Change 10x10 unit price to $129`).
+6. A pop-up asks for a short commit message — type what you changed (for example, `Update phone number` or `Change indoor car price to $45`).
 7. Leave **"Commit directly to the `main` branch"** selected and click **Commit changes**.
 
 ### Watching your change go live
