@@ -35,10 +35,10 @@ You can view the site right now without uploading anything:
 
 ## 3. How the Site Describes the Business
 
-- A shared, open, **heated** pole barn (`6,000 sq ft`, concrete floor) on 10 acres just outside Roanoke, Indiana. It is **not** climate controlled.
+- A shared, open, **heated** pole barn (`6,000 sq ft`, concrete floor) just outside Roanoke, Indiana. It is **not** climate controlled.
 - **No units, no gate, no office, no locks, no lighting claims.** The barn has no unattended access; visits are by appointment only.
 - Security cameras are on site and are **not** continuously monitored.
-- Stores cars and trucks, plus boats, campers, RVs, trailers and personal items. Priced **per vehicle or item** (boats quoted case by case at about $3 per foot).
+- Stores cars and trucks, plus boats, campers, RVs, trailers and personal items. Priced **per vehicle or item** (boats about $6 per foot of overall length (OAL), quoted case by case).
 - All heated indoor spots are pending for 2026-27 (larger items are full just for this season), so the call to action is **Join the Waitlist** and follow Facebook for availability updates.
 
 ## 4. Public URL Placeholder

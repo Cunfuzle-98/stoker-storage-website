@@ -50,6 +50,19 @@
       }
     });
 
+    var smsLinks = document.querySelectorAll("[data-config-sms]");
+    smsLinks.forEach(function (link) {
+      if (config.phone && !isPlaceholder(config.phone)) {
+        var digits = config.phone.replace(/[^+\d]/g, "");
+        if (digits) {
+          if (digits.length === 10 && digits.charAt(0) !== "+") {
+            digits = "+1" + digits;
+          }
+          link.setAttribute("href", "sms:" + digits);
+        }
+      }
+    });
+
     var emailLinks = document.querySelectorAll("[data-config-email]");
     emailLinks.forEach(function (link) {
       if (config.email) {
@@ -77,6 +90,14 @@
       var expanded = toggle.getAttribute("aria-expanded") === "true";
       toggle.setAttribute("aria-expanded", String(!expanded));
       menu.classList.toggle("is-open", !expanded);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menu.classList.contains("is-open")) {
+        toggle.setAttribute("aria-expanded", "false");
+        menu.classList.remove("is-open");
+        toggle.focus();
+      }
     });
   }
 
