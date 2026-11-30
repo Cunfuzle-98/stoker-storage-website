@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — [BUSINESS NAME]</title>
+  <meta name="description" content="Learn about [BUSINESS NAME], our locally owned self-storage facility, hours, and location.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>Gate Access: <strong data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</strong></span>
+      <span>Call us: <a href="tel:" data-config-tel>[PHONE]</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10L12 3l9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
+            <path d="M8 22V12h8v10"></path>
+            <path d="M8 15h8"></path>
+            <path d="M8 18h8"></path>
+          </svg>
+        </span>
+        <span data-config="businessName">[BUSINESS NAME]</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+        Menu
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul id="primary-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="units.html">Units &amp; Prices</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" class="nav-cta">Reserve / Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Locally Owned &amp; Operated</span>
+        <h1>About <span data-config="businessName">[BUSINESS NAME]</span></h1>
+        <p>Dependable storage backed by friendly, personal service in <span data-config="serviceArea">[CITY / AREA]</span>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Our Story</span>
+          <h2>Built for Neighbors Who Just Want Simple Storage</h2>
+
+          <!-- EDIT HERE: Replace these placeholder paragraphs with your real business story -->
+          <p>
+            Founded in <strong data-config="yearFounded">[YEAR FOUNDED]</strong> by <strong data-config="ownerName">[OWNER NAME]</strong>,
+            <span data-config="businessName">[BUSINESS NAME]</span> was started with a straightforward goal: give families and small
+            businesses in <span data-config="serviceArea">[CITY / AREA]</span> a clean, secure, and fairly priced place to store
+            their belongings without confusing contracts or surprise rate hikes.
+          </p>
+          <p>
+            [PLACEHOLDER STORY PARAGRAPH — Tell visitors a little about why you opened the facility, what makes your property
+            stand out (for example: freshly paved aisles, pest-controlled units, on-site management, or easy highway access),
+            and how you take care of your tenants.]
+          </p>
+          <p>
+            When you call or stop by, you speak directly with the people who maintain the property every day. We take pride in
+            keeping every hallway, driveway, and unit spotless and ready when you arrive.
+          </p>
+        </div>
+
+        <aside class="card">
+          <h3>Hours &amp; Location</h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Facility Address</span>
+              <span class="info-value" data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span>
+            </li>
+            <li>
+              <span class="info-label">Directions</span>
+              <span class="info-value" style="font-weight: 400; color: var(--color-text);" data-config="directionsNote">[DIRECTIONS — e.g., Located 2 miles off Highway 10, right next to Main Street Market.]</span>
+            </li>
+            <li>
+              <span class="info-label">Office Hours</span>
+              <span class="info-value" data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+            </li>
+            <li>
+              <span class="info-label">Gate Access Hours</span>
+              <span class="info-value" data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+            </li>
+            <li>
+              <span class="info-label">Phone &amp; Email</span>
+              <span class="info-value">
+                <a href="tel:" data-config-tel>[PHONE]</a> &middot;
+                <a href="mailto:" data-config-email>[EMAIL]</a>
+              </span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">What You Can Expect</span>
+          <h2>Our Promise to Every Tenant</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Clean &amp; Dry Units</h3>
+            <p>Every unit is swept, inspected, and weather-checked before a new tenant moves in.</p>
+          </article>
+          <article class="card">
+            <h3>Honest Pricing</h3>
+            <p>Clear month-to-month agreements with straightforward billing and no hidden administrative traps.</p>
+          </article>
+          <article class="card">
+            <h3>Responsive Local Care</h3>
+            <p>Need help with a gate code, switching unit sizes, or scheduling move-in? We are just a phone call away.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Come See the Facility for Yourself</h2>
+            <p>Stop by during office hours or contact us to check available units and reserve your space.</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="units.html">View Units &amp; Prices</a>
+            <a class="btn btn-outline-light" href="contact.html">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-config="businessName">[BUSINESS NAME]</h3>
+          <p data-config="tagline">Clean, secure, and affordable self-storage for your home or business.</p>
+          <p>
+            <span data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span><br>
+            Phone: <a href="tel:" data-config-tel>[PHONE]</a><br>
+            Email: <a href="mailto:" data-config-email>[EMAIL]</a>
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="units.html">Units &amp; Prices</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">Frequently Asked Questions</a></li>
+            <li><a href="contact.html">Contact &amp; Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Hours</h3>
+          <p>
+            <strong>Office Hours:</strong><br>
+            <span data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+          </p>
+          <p>
+            <strong>Gate Access Hours:</strong><br>
+            <span data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> <span data-config="businessName">[BUSINESS NAME]</span>. All rights reserved.</span>
+        <span>Month-to-month self-storage in <span data-config="serviceArea">[CITY / AREA]</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site-config.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
