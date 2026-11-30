@@ -4,10 +4,10 @@ Welcome! If you have never used Git or GitHub before, you are in the right place
 
 By the end of this guide, you will have:
 - A free GitHub account
-- Your self-storage website uploaded safely to the cloud
+- Your Stoker Storage website uploaded safely to the cloud
 - Your website live on the internet for free using **GitHub Pages**
 - Your buddy added so they can help manage or host the site
-- The confidence to edit prices, hours, or text anytime right in your web browser
+- The confidence to edit prices, contact details, or text anytime right in your web browser
 
 ---
 
@@ -47,8 +47,8 @@ On GitHub, every project lives inside a **repository** (often called a **repo**)
 1. Make sure you are signed in to GitHub.
 2. In the top-right corner of the page, click the **`+`** icon and choose **New repository**.
 3. Fill out the short form:
-   - **Repository name:** Type a short, simple name with no spaces, such as `storage-website` (or your business name, like `oak-creek-storage`).
-   - **Description (optional):** Something simple like `Website for our self-storage business`.
+   - **Repository name:** Type a short, simple name with no spaces, such as `storage-website` (or your business name, like `stoker-storage-website`).
+   - **Description (optional):** Something simple like `Website for Stoker Storage`.
    - **Public vs. Private:** Choose **Public**.
      - *Why Public?* A website is meant to be seen by the public anyway, and GitHub's free **GitHub Pages** web hosting requires a Public repository on the Free plan. (Never put private passwords or customer credit card info inside a public repository.)
    - **Initialize this repository:** Leave the checkboxes unchecked for now (no README, no `.gitignore`, no license needed — your `storage-site` folder already has its own `README.md`).
@@ -69,7 +69,7 @@ Before uploading, make sure you have filled in your business details in `storage
 2. Open the **`storage-site`** folder on your computer in Finder (Mac) or File Explorer (Windows).
 3. **Important:** Open *inside* the `storage-site` folder so you can see:
    - `index.html`
-   - `units.html`
+   - `spaces.html`
    - `about.html`
    - `contact.html`
    - `faq.html`
@@ -87,7 +87,7 @@ A **commit** is like pressing **"Save" with a short sticky note** attached. Inst
 
 6. In the first text box (the commit summary), type a short description such as:
    ```text
-   Upload first version of self-storage website
+   Upload first version of Stoker Storage website
    ```
 7. Leave **"Commit directly to the `main` branch"** selected.
 8. Click the green **Commit changes** button.
@@ -134,14 +134,14 @@ If a friend or developer is helping you host the site, connect a custom domain, 
 
 ## 7. How to Edit a Page Later (Using the Pencil Icon)
 
-You do not need special software to update your phone number, business hours, or prices after the site is live. You can edit any file directly on GitHub:
+You do not need special software to update your phone number, access details, or prices after the site is live. You can edit any file directly on GitHub:
 
 ### Example: Updating your business info or a price
 
 1. Go to your repository on GitHub.
 2. Click the file you want to edit:
-   - To change your **business name, phone, email, address, or hours** across the whole site, click **`assets`**, then click **`site-config.js`**.
-   - To change a **price**, click **`units.html`** (the Spaces & Prices page).
+   - To change your **business name, phone, email, address, or access note** across the whole site, click **`assets`**, then click **`site-config.js`**.
+   - To change a **price**, click **`spaces.html`** (the Spaces & Prices page).
    - To edit your **story** or **FAQ answers**, click **`about.html`** or **`faq.html`**.
 3. Look at the top-right corner of the file preview box and click the **pencil icon** (hovering over it says **Edit this file**).
 4. Click into the text and make your change.

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Self-Storage Website Stylesheet
+   Stoker Storage Website Stylesheet
    Plain CSS — no build tools or frameworks required.
    To change brand colors, edit the variables inside :root below.
    ========================================================================== */
@@ -175,6 +175,17 @@ p {
   justify-content: space-between;
   align-items: center;
   gap: 0.5rem 1.5rem;
+}
+
+.top-bar-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+}
+
+.top-bar-sep {
+  color: #64748b;
 }
 
 .top-bar a {
@@ -591,14 +602,14 @@ p {
   border-bottom: none;
 }
 
-.unit-size {
+.space-name {
   font-weight: 800;
   font-size: 1.08rem;
   color: var(--color-primary);
   white-space: nowrap;
 }
 
-.unit-sqft {
+.space-detail {
   display: block;
   font-size: 0.82rem;
   font-weight: 500;
@@ -634,7 +645,7 @@ p {
   color: #92400e;
 }
 
-/* Info List & Hours */
+/* Info List */
 .info-list {
   list-style: none;
   margin: 0;
@@ -668,16 +679,6 @@ p {
   font-size: 1.02rem;
   font-weight: 600;
   color: var(--color-primary);
-}
-
-/* Map Placeholder Box */
-.map-placeholder {
-  background: linear-gradient(135deg, #e8f0f8 0%, #f1f5f9 100%);
-  border: 2px dashed #94a3b8;
-  border-radius: var(--radius-md);
-  padding: 2.25rem 1.5rem;
-  text-align: center;
-  color: var(--color-text-muted);
 }
 
 /* Contact Form */

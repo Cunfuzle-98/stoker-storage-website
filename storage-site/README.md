@@ -1,6 +1,6 @@
-# Self-Storage Website (`storage-site/`)
+# Stoker Storage Website (`storage-site/`)
 
-This folder contains a complete, ready-to-edit static website for Stoker Storage.
+This folder contains a complete, ready-to-edit static website for Stoker Storage LLC.
 It uses plain HTML, CSS, and a tiny bit of JavaScript — **no special software, no build steps, and no paid hosting required.**
 
 ---
@@ -22,35 +22,28 @@ You can view the site right now without uploading anything:
 
 | File | What it controls |
 | :--- | :--- |
-| `assets/site-config.js` | **Start here!** Business name, phone, email, address, access note, Facebook link, and directions. Editing this ONE file updates every page. |
+| `assets/site-config.js` | **Start here!** Business name, legal name, phone, email, address, access note, Facebook link, and directions. Editing this ONE file updates every page. |
 | `index.html` | Home page (hero, waitlist notice, highlights, pricing at a glance). |
-| `units.html` | "Spaces & Prices" page. Storage is priced per vehicle; there are no unit sizes. |
-| `about.html` | The business story (draft) and location. |
-| `contact.html` | Contact details and the waitlist/inquiry form (opens the visitor's email app). |
+| `spaces.html` | "Spaces & Prices" page. Storage is priced per vehicle or item. |
+| `about.html` | The business story and location. |
+| `contact.html` | Direct contact options (call/text and Facebook) and the email waitlist form (opens the visitor's email app). |
 | `faq.html` | Frequently asked questions, using the owner's answers. |
 | `assets/styles.css` | Colors, fonts, spacing, and mobile layout. Brand colors are at the top under `:root`. |
 | `assets/site.js` | Fills in the business info, runs the mobile menu, and builds the contact form email. Normally you do not edit this. |
 
 ---
 
-## 3. Things the Owner Still Needs to Confirm
+## 3. How the Site Describes the Business
 
-Look for text in `[BRACKETS]` and for yellow or blue "Owner note" boxes on the pages. Nothing here is published as fact until confirmed.
+- A shared, open, **heated** pole barn (`6,000 sq ft`, concrete floor) on 10 acres just outside Roanoke, Indiana. It is **not** climate controlled.
+- **No units, no gate, no office, no locks, no lighting claims.** The barn has no unattended access; visits are by appointment only.
+- Security cameras are on site and are **not** continuously monitored.
+- Stores cars and trucks, plus boats, campers, RVs, trailers and personal items. Priced **per vehicle or item** (boats quoted case by case at about $3 per foot).
+- All heated indoor spots are pending for 2026-27 (larger items are full just for this season), so the call to action is **Join the Waitlist** and follow Facebook for availability updates.
 
-- **Tagline** and **year founded** (neither is on the site yet).
-- **About story** in `about.html` (draft, awaiting approval).
-- **Prices for outdoor parking, campers/RVs/trailers, and personal items** (`index.html` and `units.html`).
-- **Whether to show prices** while all indoor spots are pending, and **next season's rate** (`units.html`).
-- **Directions** from US-24 / I-69 or a landmark (`assets/site-config.js`, `directionsNote`).
-- **Brand colors:** taken from the logo (navy `#001d42`, blue `#0150b9`) at the top of `assets/styles.css`. Confirm or change them. The amber button color is a design choice.
-- Remove each "Owner note" box once its items are settled.
+## 4. Public URL Placeholder
 
-## 4. How the Site Describes the Business
-
-- A shared, open, **heated** pole barn (60x100 ft, concrete floor). It is **not** climate controlled.
-- **No units, no gate, no lighting claims.** The barn has no unattended access; visits are by appointment.
-- Stores cars and trucks, plus boats, campers, RVs, trailers and personal items. Priced **per vehicle or item**.
-- All heated indoor spots are pending for 2026-27 (larger items are full just for this season), so the call to action is **Join the Waitlist**.
+Each HTML page includes Open Graph tags, a canonical link, and `LocalBusiness` JSON-LD using `https://stokerstorage.com` as a placeholder URL until the final public URL is confirmed. Update those URLs in the `<head>` of all five HTML files once the live domain is final.
 
 ## 5. Images
 

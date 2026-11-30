@@ -35,10 +35,15 @@
     var phoneLinks = document.querySelectorAll("[data-config-tel]");
     phoneLinks.forEach(function (link) {
       if (config.phone) {
-        link.textContent = config.phone;
+        if (!link.querySelector("[data-config]")) {
+          link.textContent = config.phone;
+        }
         if (!isPlaceholder(config.phone)) {
           var digits = config.phone.replace(/[^+\d]/g, "");
           if (digits) {
+            if (digits.length === 10 && digits.charAt(0) !== "+") {
+              digits = "+1" + digits;
+            }
             link.setAttribute("href", "tel:" + digits);
           }
         }
