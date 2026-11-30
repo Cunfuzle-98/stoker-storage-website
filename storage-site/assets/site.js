@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Shared Site Behavior (Navigation, Business Info Injection, Contact Form)
+   Common Site Behavior (Navigation, Business Info Injection, Contact Form)
    You normally do not need to edit this file. Edit assets/site-config.js instead.
    ========================================================================== */
 
@@ -8,8 +8,46 @@
 
   var config = window.SITE_CONFIG || {};
 
+  var WAITLIST_SPACE_LABELS = {
+    "car-truck": "Car/truck",
+    "boat": "Boat",
+    "boat-rv": "Boat",
+    "camper-rv": "Camper/RV/trailer",
+    "personal": "Personal items",
+    "outdoor": "Outdoor parking"
+  };
+
   function isPlaceholder(value) {
     return typeof value !== "string" || value.trim() === "" || value.indexOf("[") === 0;
+  }
+
+  function normalizeSpaceParam(value) {
+    if (typeof value !== "string") {
+      return "";
+    }
+    var key = value.trim().toLowerCase();
+    return key === "boat-rv" ? "boat" : key;
+  }
+
+  function buildWaitlistUrl(baseUrl, spaceKey) {
+    if (!baseUrl) {
+      return "";
+    }
+    var normalized = normalizeSpaceParam(spaceKey);
+    var label = normalized && WAITLIST_SPACE_LABELS[normalized];
+    var entryId = config.waitlistFormSpaceEntryId;
+    if (label && entryId && !isPlaceholder(entryId)) {
+      var sep = baseUrl.indexOf("?") === -1 ? "?" : "&";
+      return (
+        baseUrl +
+        sep +
+        "usp=pp_url&" +
+        encodeURIComponent(entryId) +
+        "=" +
+        encodeURIComponent(label)
+      );
+    }
+    return baseUrl;
   }
 
   function applySiteConfig() {
@@ -28,7 +66,12 @@
     document.querySelectorAll("[data-config-href]").forEach(function (link) {
       var key = link.getAttribute("data-config-href");
       if (config[key]) {
-        link.setAttribute("href", config[key]);
+        if (key === "waitlistFormUrl") {
+          var spaceKey = link.getAttribute("data-waitlist-space");
+          link.setAttribute("href", buildWaitlistUrl(config[key], spaceKey));
+        } else {
+          link.setAttribute("href", config[key]);
+        }
       }
     });
 
@@ -108,16 +151,27 @@
     }
 
     var spaceSelect = document.getElementById("space-type");
-    if (spaceSelect && window.location.search) {
+    var preselected = "";
+    if (window.location.search) {
       var params = new URLSearchParams(window.location.search);
-      var preselected = params.get("space");
-      if (preselected) {
-        for (var i = 0; i < spaceSelect.options.length; i++) {
-          if (spaceSelect.options[i].value === preselected) {
-            spaceSelect.value = preselected;
-            break;
-          }
+      preselected = normalizeSpaceParam(params.get("space"));
+    }
+
+    if (spaceSelect && preselected) {
+      for (var i = 0; i < spaceSelect.options.length; i++) {
+        if (spaceSelect.options[i].value === preselected) {
+          spaceSelect.value = preselected;
+          break;
         }
+      }
+    }
+
+    var primaryWaitlistLink = document.querySelector("[data-waitlist-from-query]");
+    if (primaryWaitlistLink && preselected && WAITLIST_SPACE_LABELS[preselected]) {
+      var baseWaitlistUrl = config.waitlistFormUrl || primaryWaitlistLink.getAttribute("href");
+      if (baseWaitlistUrl) {
+        var cleanBase = baseWaitlistUrl.split("?")[0];
+        primaryWaitlistLink.setAttribute("href", buildWaitlistUrl(cleanBase, preselected));
       }
     }
 

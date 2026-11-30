@@ -34,10 +34,8 @@
     "email": "chase@stokerstorage.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "595 E 900 N",
-      "addressLocality": "Huntington",
+      "addressLocality": "Roanoke area",
       "addressRegion": "IN",
-      "postalCode": "46750",
       "addressCountry": "US"
     },
     "areaServed": "Roanoke, Indiana",
@@ -93,7 +91,7 @@
       <div class="container">
         <span class="eyebrow">Get in Touch</span>
         <h1>Contact &amp; Waitlist</h1>
-        <p>Call or text us, or message us on Facebook for the fastest reply. You can also send a waitlist inquiry by email below. All heated indoor spots are pending this season, so we are taking a waitlist.</p>
+        <p>Fill out our Google Form to join the waitlist &mdash; it is the main way to get on the list. You can also call, text, message us on Facebook, or email us below. All heated indoor spots are pending this season, so we are taking a waitlist (no online reservations).</p>
       </div>
     </section>
 
@@ -101,16 +99,16 @@
       <div class="container grid-2">
         <div style="display: grid; gap: 1.5rem; align-content: start;">
           <div class="card">
-            <h2>Call, Text, or Message on Facebook</h2>
+            <h2>Join the Waitlist or Reach Out</h2>
             <p style="margin-bottom: 1.25rem;">
-              The fastest way to join the waitlist or ask a question is to call, text, or message us on Facebook.
-              Follow our Facebook page for availability updates.
+              Use the waitlist form to tell us what you would like to store. You can also call, text, or message us on Facebook, and follow our Facebook page for availability updates.
             </p>
 
             <div class="btn-group" style="margin-bottom: 1.5rem;">
-              <a class="btn btn-primary" href="tel:+12602675391" data-config-tel>Call <span data-config="phone">(260) 267-5391</span></a>
-              <a class="btn btn-primary" href="sms:+12602675391" data-config-sms>Text us</a>
-              <a class="btn btn-secondary" href="https://www.facebook.com/profile.php?id=61577421077853" data-config-href="facebookUrl" target="_blank" rel="noopener">Message or Follow on Facebook</a>
+              <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfRL5HOei7xev-HSkUP11dljyKKY4d7Seoj_GLocaTvF9N2QQ/viewform" data-config-href="waitlistFormUrl" data-waitlist-from-query target="_blank" rel="noopener">Join the Waitlist</a>
+              <a class="btn btn-secondary" href="tel:+12602675391" data-config-tel>Call <span data-config="phone">(260) 267-5391</span></a>
+              <a class="btn btn-secondary" href="sms:+12602675391" data-config-sms>Text us</a>
+              <a class="btn btn-outline" href="https://www.facebook.com/profile.php?id=61577421077853" data-config-href="facebookUrl" target="_blank" rel="noopener">Message or Follow on Facebook</a>
               <a class="btn btn-outline" href="https://docs.google.com/document/d/1NySn-tkI5GPoHMOZrPPVh_lT7i9Ei0sQM8x5dW_ixFg/export?format=pdf" data-config-href="agreementUrl" target="_blank" rel="noopener">Download our customer agreement (PDF)</a>
             </div>
 
@@ -128,8 +126,8 @@
                 <span class="info-value"><a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a></span>
               </li>
               <li>
-                <span class="info-label">Barn Address</span>
-                <span class="info-value" data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span>
+                <span class="info-label">Location</span>
+                <span class="info-value" data-config="location">Just outside Roanoke, IN</span>
               </li>
               <li>
                 <span class="info-label">Access</span>
@@ -139,15 +137,15 @@
           </div>
 
           <div class="card">
-            <h3>Directions</h3>
-            <p data-config="directionsNote">On 900 N, a few minutes outside Roanoke, IN.</p>
+            <h3>Location &amp; Visits</h3>
+            <p><strong data-config="location">Just outside Roanoke, IN</strong>. <span data-config="addressNote">Exact address is shared when you book a visit.</span></p>
           </div>
         </div>
 
         <div class="card">
-          <h2>Email Waitlist Form</h2>
+          <h2>Or email us</h2>
           <p class="form-help" style="margin-bottom: 1.25rem;">
-            Prefer email? Fill this out and click <strong>Open Email App to Send</strong>. Submitting opens your own email app with a pre-filled message addressed to <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a> &mdash; just send it from your email app. There are no online reservations; we will follow up and set up a visit.
+            Prefer email as a backup? Fill this out and click <strong>Open Email App to Send</strong>. Submitting opens your own email app with a pre-filled message addressed to <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a> &mdash; just send it from your email app. There are no online reservations; we will follow up and set up a visit.
           </p>
 
           <!--
@@ -179,7 +177,8 @@
                 <select id="space-type" name="space">
                   <option value="not-sure">Not sure yet</option>
                   <option value="car-truck">Indoor car or truck</option>
-                  <option value="boat-rv">Boat, camper, RV or trailer</option>
+                  <option value="boat">Indoor boat</option>
+                  <option value="camper-rv">Camper, RV or trailer</option>
                   <option value="personal">Personal items</option>
                   <option value="outdoor">Outdoor parking</option>
                 </select>
@@ -220,7 +219,7 @@
           <h3 data-config="legalName">Stoker Storage LLC</h3>
           <p>Family-run heated indoor vehicle storage just outside Roanoke, Indiana.</p>
           <p>
-            <span data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span><br>
+            <span data-config="location">Just outside Roanoke, IN</span><br>
             Call or text: <a href="tel:+12602675391" data-config-tel>(260) 267-5391</a> &middot; <a href="sms:+12602675391" data-config-sms>Text us</a><br>
             Email: <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a><br>
             <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-href="facebookUrl" target="_blank" rel="noopener">Follow us on Facebook for availability updates</a>
@@ -242,7 +241,8 @@
           <h3>Visiting the Barn</h3>
           <p>
             <strong>Access:</strong><br>
-            <span data-config="accessHours">By appointment only</span>
+            <span data-config="accessHours">By appointment only</span><br>
+            <span data-config="addressNote">Exact address is shared when you book a visit.</span>
           </p>
         </div>
       </div>
