@@ -1,6 +1,5 @@
 /* ==========================================================================
-   Shared Site Behavior (Navigation, Business Info Injection, Media Fallbacks,
-   and Waitlist / Contact Form)
+   Shared Site Behavior (Navigation, Business Info Injection, Contact Form)
    You normally do not need to edit this file. Edit assets/site-config.js instead.
    ========================================================================== */
 
@@ -26,13 +25,25 @@
       document.title = document.title.replace("[BUSINESS NAME]", config.businessName);
     }
 
+    document.querySelectorAll("[data-config-href]").forEach(function (link) {
+      var key = link.getAttribute("data-config-href");
+      if (config[key]) {
+        link.setAttribute("href", config[key]);
+      }
+    });
+
     var phoneLinks = document.querySelectorAll("[data-config-tel]");
     phoneLinks.forEach(function (link) {
       if (config.phone) {
-        link.textContent = config.phone;
+        if (!link.querySelector("[data-config]")) {
+          link.textContent = config.phone;
+        }
         if (!isPlaceholder(config.phone)) {
           var digits = config.phone.replace(/[^+\d]/g, "");
           if (digits) {
+            if (digits.length === 10 && digits.charAt(0) !== "+") {
+              digits = "+1" + digits;
+            }
             link.setAttribute("href", "tel:" + digits);
           }
         }
@@ -46,13 +57,6 @@
         if (!isPlaceholder(config.email)) {
           link.setAttribute("href", "mailto:" + config.email);
         }
-      }
-    });
-
-    var facebookLinks = document.querySelectorAll("[data-config-facebook]");
-    facebookLinks.forEach(function (link) {
-      if (config.facebookUrl && !isPlaceholder(config.facebookUrl)) {
-        link.setAttribute("href", config.facebookUrl);
       }
     });
 
@@ -76,46 +80,13 @@
     });
   }
 
-  function initOptionalMedia() {
-    var images = document.querySelectorAll("img.optional-media");
-    images.forEach(function (img) {
-      var wrapper = img.closest(".media-placeholder");
-
-      function markMissing() {
-        img.hidden = true;
-        if (wrapper) {
-          wrapper.classList.add("is-missing");
-        }
-      }
-
-      function markLoaded() {
-        img.hidden = false;
-        if (wrapper) {
-          wrapper.classList.remove("is-missing");
-          wrapper.classList.add("is-loaded");
-        }
-      }
-
-      img.addEventListener("error", markMissing);
-      img.addEventListener("load", markLoaded);
-
-      if (img.complete) {
-        if (img.naturalWidth === 0) {
-          markMissing();
-        } else {
-          markLoaded();
-        }
-      }
-    });
-  }
-
   function initContactForm() {
     var form = document.getElementById("contact-form");
     if (!form) {
       return;
     }
 
-    var spaceSelect = document.getElementById("vehicle-type");
+    var spaceSelect = document.getElementById("space-type");
     if (spaceSelect && window.location.search) {
       var params = new URLSearchParams(window.location.search);
       var preselected = params.get("space");
@@ -129,7 +100,7 @@
       }
     }
 
-    var recipientEmail = config.email || "";
+    var recipientEmail = config.email || "[EMAIL]";
     if (!isPlaceholder(recipientEmail)) {
       form.setAttribute("action", "mailto:" + recipientEmail);
     }
@@ -142,24 +113,22 @@
       var name = (document.getElementById("full-name").value || "").trim();
       var email = (document.getElementById("visitor-email").value || "").trim();
       var phone = (document.getElementById("visitor-phone").value || "").trim();
-      var spaceLabel = spaceSelect ? spaceSelect.options[spaceSelect.selectedIndex].text : "General inquiry";
-      var vehicleDetailsEl = document.getElementById("vehicle-details");
-      var vehicleDetails = vehicleDetailsEl ? (vehicleDetailsEl.value || "").trim() : "";
-      var targetDateEl = document.getElementById("move-in-date");
-      var targetDate = targetDateEl ? (targetDateEl.value || "").trim() : "";
+      var space = spaceSelect ? spaceSelect.options[spaceSelect.selectedIndex].text : "Not sure yet";
+      var vehicle = (document.getElementById("vehicle-details").value || "").trim();
+      var moveIn = (document.getElementById("move-in-date").value || "").trim();
       var message = (document.getElementById("message").value || "").trim();
 
-      var subject = "Stoker Storage Waitlist / Inquiry (" + spaceLabel + ") - " + name;
+      var subject = "Storage Waitlist Inquiry (" + space + ") - " + name;
       var bodyLines = [
         "Name: " + name,
         "Email: " + email,
         "Phone: " + (phone || "Not provided"),
-        "Storage Interest: " + spaceLabel,
-        "Vehicle Details: " + (vehicleDetails || "Not provided"),
-        "Target Move-In / Season: " + (targetDate || "Flexible"),
+        "Looking to store: " + space,
+        "Vehicle: " + (vehicle || "Not provided"),
+        "Estimated Start Date: " + (moveIn || "Flexible"),
         "",
         "Message:",
-        message || "Please add me to the waitlist and let me know about next steps."
+        message || "Please add me to the waitlist and let me know next steps."
       ];
 
       var mailtoHref =
@@ -175,11 +144,11 @@
         if (isPlaceholder(recipientEmail)) {
           statusBox.className = "notice form-status is-visible";
           var strongWarn = document.createElement("strong");
-          strongWarn.textContent = "Email not configured: ";
+          strongWarn.textContent = "Placeholder email detected: ";
           statusBox.appendChild(strongWarn);
           statusBox.appendChild(
             document.createTextNode(
-              "Update the email field in assets/site-config.js so this form opens a ready-to-send email."
+              "Update the email field in assets/site-config.js with your real email address so this form opens a ready-to-send email to your inbox."
             )
           );
         } else {
@@ -197,7 +166,7 @@
           directLink.textContent = recipientEmail;
           statusBox.appendChild(directLink);
           statusBox.appendChild(
-            document.createTextNode(" or call/text " + (config.phone || "(260) 267-5391") + ".")
+            document.createTextNode(" or call " + (config.phone || "[PHONE]") + ".")
           );
           window.location.href = mailtoHref;
         }
@@ -208,7 +177,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     applySiteConfig();
     initMobileNav();
-    initOptionalMedia();
     initContactForm();
   });
 })();

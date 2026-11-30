@@ -1,18 +1,20 @@
 # Stoker Storage Website (`storage-site/`)
 
-This folder contains the static website for **Stoker Storage LLC** — heated indoor vehicle storage in a shared 60x100 pole barn just outside Roanoke, Indiana.
-It uses plain HTML, CSS, and a small amount of JavaScript — **no special software, no build steps, and no paid hosting required.**
+This folder contains a complete, ready-to-edit static website for Stoker Storage LLC.
+It uses plain HTML, CSS, and a tiny bit of JavaScript — **no special software, no build steps, and no paid hosting required.**
 
 ---
 
 ## 1. How to Preview the Website on Your Computer
 
+You can view the site right now without uploading anything:
+
 1. Open the `storage-site` folder on your computer.
 2. Double-click **`index.html`**.
 3. It will open in your normal web browser (Chrome, Edge, Safari, or Firefox).
-4. Use the top navigation (`Home`, `Spaces & Pricing`, `About`, `FAQ`, `Join Waitlist`) to preview all five pages.
+4. Click the navigation links at the top (`Home`, `Spaces & Prices`, `About`, `FAQ`, `Join the Waitlist`) to preview all five pages.
 
-> **Tip:** Whenever you save an edit to any file, switch back to your browser and press **Refresh** (`Ctrl+R` on Windows, `Cmd+R` on Mac) to see your change right away.
+> **Tip:** Whenever you save an edit to any file, switch back to your browser and press **Refresh** (`Ctrl+R` on Windows, `Cmd+R` on Mac) to see your change immediately.
 
 ---
 
@@ -20,49 +22,35 @@ It uses plain HTML, CSS, and a small amount of JavaScript — **no special softw
 
 | File | What it controls |
 | :--- | :--- |
-| `assets/site-config.js` | Shared contact info, address, Facebook link, access note, directions note, and current season status. Editing this file updates shared labels across all pages. |
-| `index.html` | Home page (hero with barn photo, waitlist banner, barn highlights, security section, and per-vehicle pricing summary). |
-| `spaces.html` | Spaces & Pricing page (per-vehicle car/truck introductory rate, boat pricing, outdoor parking placeholder, prepay special, fees, and policies). |
-| `about.html` | Business story (draft pending owner confirmation), barn details, contact info, and barn photos. |
-| `faq.html` | Frequently Asked Questions (availability, pricing, heating, insurance, battery tenders, barn cats, key policy, access, payments, and rules). |
-| `contact.html` | Waitlist / contact inquiry form (opens email), direct contact links, move-in steps, and directions. |
-| `assets/styles.css` | Layout, fonts, spacing, and colors. Brand color variables are at the top under `:root`. |
-| `assets/site.js` | Small helper script for shared config fields, mobile menu, optional photo placeholders, and the waitlist email form. |
+| `assets/site-config.js` | **Start here!** Business name, legal name, phone, email, address, access note, Facebook link, and directions. Editing this ONE file updates every page. |
+| `index.html` | Home page (hero, waitlist notice, highlights, pricing at a glance). |
+| `spaces.html` | "Spaces & Prices" page. Storage is priced per vehicle or item. |
+| `about.html` | The business story and location. |
+| `contact.html` | Direct contact options (call/text and Facebook) and the email waitlist form (opens the visitor's email app). |
+| `faq.html` | Frequently asked questions, using the owner's answers. |
+| `assets/styles.css` | Colors, fonts, spacing, and mobile layout. Brand colors are at the top under `:root`. |
+| `assets/site.js` | Fills in the business info, runs the mobile menu, and builds the contact form email. Normally you do not edit this. |
 
 ---
 
-## 3. Logos & Photo Files
+## 3. How the Site Describes the Business
 
-### Already uploaded in `storage-site/assets/`
-- `assets/logo-horizontal-cropped.png` — used in the header navigation on every page.
-- `assets/logo-square-cropped.png` — used as the browser favicon, social preview image, and footer logo.
-- `assets/barn-wide-blurred.jpg` — used as the hero photo on `index.html` and barn photo on `about.html` (checked for readable license plates; visible plates are blurred).
+- A shared, open, **heated** pole barn (`6,000 sq ft`, concrete floor) on 10 acres just outside Roanoke, Indiana. It is **not** climate controlled.
+- **No units, no gate, no office, no locks, no lighting claims.** The barn has no unattended access; visits are by appointment only.
+- Security cameras are on site and are **not** continuously monitored.
+- Stores cars and trucks, plus boats, campers, RVs, trailers and personal items. Priced **per vehicle or item** (boats quoted case by case at about $3 per foot).
+- All heated indoor spots are pending for 2026-27 (larger items are full just for this season), so the call to action is **Join the Waitlist** and follow Facebook for availability updates.
 
-### Still need to be uploaded
-The pages already include placeholder references for these two image files (they fall back cleanly to a text box until uploaded):
-- `assets/barn-camera.jpg` — security and facility section on `index.html` and `about.html`.
-- `assets/all-spots-pending.png` — seasonal waitlist banner on `index.html` and `spaces.html`.
+## 4. Public URL Placeholder
 
-When you upload those files into `storage-site/assets/` using those exact filenames, they will appear on the site automatically.
-**Photo rule:** Always blur license plates in any vehicle photo before uploading.
+Each HTML page includes Open Graph tags, a canonical link, and `LocalBusiness` JSON-LD using `https://stokerstorage.com` as a placeholder URL until the final public URL is confirmed. Update those URLs in the `<head>` of all five HTML files once the live domain is final.
 
----
+## 5. Images
 
-## 4. Items Pending Owner Confirmation
-
-These items are either held back or shown as draft / "Coming soon" until confirmed by Chase and Emma Joann Stoker:
-
-- **About-us story** in `about.html` — currently uses the approved-pending draft text; edit or confirm as needed.
-- **Tagline** — none added yet.
-- **Outdoor parking price** — marked "Coming soon" on `spaces.html` and `index.html`.
-- **Next season's rate** and whether to keep showing prices while indoor spots are pending.
-- **Directions** from US-24 / I-69 or a nearby landmark — currently marked "Coming soon" in `assets/site-config.js`.
-- **Access times** beyond "by appointment" — currently only lists "By appointment."
-- **Brand colors** — currently charcoal/slate pulled from the monochrome logo with a warm amber accent in `assets/styles.css`.
-- **Additional payment methods** (such as Venmo or online cards) if added later.
+Images are in `assets/images/`: the logo (header), a favicon, and the barn photo (home hero and About page). Vehicle license plates must be blurred in any photo you add.
 
 ---
 
-## 5. Putting Your Website Online
+## 6. Putting Your Website Online
 
-Follow the companion guide **`git-github-guide.md`** in the repository root for plain-English, step-by-step instructions to edit files on GitHub and publish with GitHub Pages.
+Follow the companion guide **`git-github-guide.md`** (next to this folder) for plain-English steps to upload this website to GitHub and publish it free with GitHub Pages.
