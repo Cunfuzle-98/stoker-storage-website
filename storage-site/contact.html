@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact &amp; Reserve — [BUSINESS NAME]</title>
-  <meta name="description" content="Contact [BUSINESS NAME] to reserve a self-storage unit, ask a question, or get directions.">
+  <title>Join the Waitlist &amp; Contact — Stoker Storage</title>
+  <meta name="description" content="Join the waitlist or contact Stoker Storage just outside Roanoke, Indiana. Call or text (260) 267-5391, email, or message on Facebook.">
+  <meta property="og:title" content="Join the Waitlist &amp; Contact — Stoker Storage">
+  <meta property="og:description" content="Call, text, email, or message Stoker Storage on Facebook to join the waitlist or visit the barn.">
+  <meta property="og:image" content="assets/logo-square-cropped.png">
+  <link rel="icon" type="image/png" href="assets/logo-square-cropped.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -12,23 +16,18 @@
 
   <div class="top-bar">
     <div class="container top-bar-inner">
-      <span>Gate Access: <strong data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</strong></span>
-      <span>Call us: <a href="tel:" data-config-tel>[PHONE]</a></span>
+      <span data-config="locationSummary">On 900 N, a few minutes outside Roanoke, IN</span>
+      <span class="top-bar-links">
+        <span>Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a></span>
+        <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Facebook</a>
+      </span>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 10L12 3l9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
-            <path d="M8 22V12h8v10"></path>
-            <path d="M8 15h8"></path>
-            <path d="M8 18h8"></path>
-          </svg>
-        </span>
-        <span data-config="businessName">[BUSINESS NAME]</span>
+        <img class="brand-logo" src="assets/logo-horizontal-cropped.png" alt="Stoker Storage">
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -43,10 +42,10 @@
       <nav aria-label="Main navigation">
         <ul id="primary-nav" class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="units.html">Units &amp; Prices</a></li>
+          <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html" class="nav-cta" aria-current="page">Reserve / Contact</a></li>
+          <li><a href="contact.html" class="nav-cta" aria-current="page">Join Waitlist</a></li>
         </ul>
       </nav>
     </div>
@@ -55,72 +54,74 @@
   <main id="main-content">
     <section class="page-header">
       <div class="container">
-        <span class="eyebrow">We Are Here to Help</span>
-        <h1>Contact &amp; Unit Reservations</h1>
-        <p>Call us, email us, or send a reservation inquiry below. We typically reply within one business day.</p>
+        <span class="eyebrow">Waitlist Open</span>
+        <h1>Join the Waitlist &amp; Contact Us</h1>
+        <p>
+          All heated indoor spots are pending for the 2026–27 season, with cars and trucks first on the waitlist.
+          We do not take online reservations — call or text, email, or message us on Facebook to get on the list or visit the barn.
+        </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container grid-2">
         <div class="card">
-          <h2>Send a Message or Hold a Unit</h2>
+          <h2>Join the Waitlist or Send a Question</h2>
           <p class="form-help" style="margin-bottom: 1.25rem;">
-            Fill out the details below and click <strong>Send Inquiry</strong>. Your email app will open with your message ready to send to us.
+            Fill out the fields below and click <strong>Open Email to Send</strong>. Your email app will open with your message ready to send to
+            <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a>.
           </p>
 
-          <!--
-            HOW THIS FORM WORKS:
-            Because this is a simple static website (no backend server), submitting the form opens
-            a pre-filled email (mailto:) addressed to the email in assets/site-config.js.
-            Later, if you want submissions sent directly from the webpage, you can connect a free
-            service like Formspree (https://formspree.io) by replacing the form action below.
-          -->
-          <form id="contact-form" class="contact-form" action="mailto:[EMAIL]" method="post" enctype="text/plain">
+          <form id="contact-form" class="contact-form" action="mailto:chase@stokerstorage.com" method="post" enctype="text/plain">
             <div class="form-row">
               <div class="form-group">
                 <label for="full-name">Your Name *</label>
-                <input id="full-name" name="name" type="text" required placeholder="Jane Doe">
+                <input id="full-name" name="name" type="text" required placeholder="Your name">
               </div>
 
               <div class="form-group">
                 <label for="visitor-email">Your Email *</label>
-                <input id="visitor-email" name="email" type="email" required placeholder="jane@example.com">
+                <input id="visitor-email" name="email" type="email" required placeholder="you@example.com">
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
                 <label for="visitor-phone">Phone Number</label>
-                <input id="visitor-phone" name="phone" type="tel" placeholder="(555) 123-4567">
+                <input id="visitor-phone" name="phone" type="tel" placeholder="(260) 555-0199">
               </div>
 
               <div class="form-group">
-                <label for="unit-size">Preferred Unit Size</label>
-                <select id="unit-size" name="unit">
-                  <option value="Not sure yet">Not sure yet — help me choose</option>
-                  <option value="5x5">5 &times; 5 (Small Closet)</option>
-                  <option value="5x10">5 &times; 10 (Walk-In Closet)</option>
-                  <option value="10x10">10 &times; 10 (Half Garage)</option>
-                  <option value="10x15">10 &times; 15 (Large Room)</option>
-                  <option value="10x20">10 &times; 20 (1-Car Garage)</option>
-                  <option value="10x30">10 &times; 30 (Extra-Long Garage)</option>
+                <label for="vehicle-type">What Are You Storing?</label>
+                <select id="vehicle-type" name="space">
+                  <option value="car-truck">Car or Truck (Indoor Heated Barn)</option>
+                  <option value="boat">Boat (Indoor — Case by Case / Next Season)</option>
+                  <option value="rv-trailer">RV, Camper, or Trailer (Next Season)</option>
+                  <option value="outdoor">Outdoor Parking</option>
+                  <option value="general">General Question / Barn Visit</option>
                 </select>
               </div>
             </div>
 
-            <div class="form-group">
-              <label for="move-in-date">Estimated Move-In Date</label>
-              <input id="move-in-date" name="moveInDate" type="date">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="vehicle-details">Vehicle Details (Optional)</label>
+                <input id="vehicle-details" name="vehicleDetails" type="text" placeholder="Year, make, model (or boat length)">
+              </div>
+
+              <div class="form-group">
+                <label for="move-in-date">Target Move-In Date (Optional)</label>
+                <input id="move-in-date" name="moveInDate" type="date">
+              </div>
             </div>
 
             <div class="form-group">
               <label for="message">Questions or Notes</label>
-              <textarea id="message" name="message" placeholder="Tell us what you are storing, when you would like to move in, or any questions you have."></textarea>
+              <textarea id="message" name="message" placeholder="Let us know if you would like to join the waitlist, ask about prepaying multiple months, or set up a quick visit to the barn."></textarea>
             </div>
 
             <div>
-              <button class="btn btn-primary" type="submit">Send Inquiry via Email</button>
+              <button class="btn btn-primary" type="submit">Open Email to Send</button>
             </div>
 
             <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
@@ -129,36 +130,48 @@
 
         <div style="display: grid; gap: 1.5rem; align-content: start;">
           <div class="card">
-            <h2>Facility Details</h2>
+            <h2>Reach Us Directly</h2>
             <ul class="info-list">
               <li>
-                <span class="info-label">Address</span>
-                <span class="info-value" data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span>
-              </li>
-              <li>
-                <span class="info-label">Phone</span>
-                <span class="info-value"><a href="tel:" data-config-tel>[PHONE]</a></span>
+                <span class="info-label">Call or Text (Google Voice)</span>
+                <span class="info-value"><a href="tel:2602675391" data-config-tel>(260) 267-5391</a></span>
               </li>
               <li>
                 <span class="info-label">Email</span>
-                <span class="info-value"><a href="mailto:" data-config-email>[EMAIL]</a></span>
+                <span class="info-value"><a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a></span>
               </li>
               <li>
-                <span class="info-label">Office Hours</span>
-                <span class="info-value" data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+                <span class="info-label">Facebook</span>
+                <span class="info-value"><a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Message Stoker Storage on Facebook</a></span>
               </li>
               <li>
-                <span class="info-label">Gate Access Hours</span>
-                <span class="info-value" data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+                <span class="info-label">Barn Address</span>
+                <span class="info-value" data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span>
+              </li>
+              <li>
+                <span class="info-label">Office &amp; Access</span>
+                <span class="info-value" style="font-weight: 400; color: var(--color-text);">
+                  No staffed office. Visits and barn access are <strong>by appointment</strong>.
+                </span>
               </li>
             </ul>
           </div>
 
-          <div class="map-placeholder">
-            <h3 style="margin-bottom: 0.5rem;">Map &amp; Directions Placeholder</h3>
-            <p data-config="directionsNote" style="margin-bottom: 0.75rem;">[DIRECTIONS — e.g., Located 2 miles off Highway 10, right next to Main Street Market.]</p>
-            <p style="font-size: 0.88rem; margin-bottom: 0;">
-              <em>Optional: Later, you can paste a Google Maps embed code here so visitors can click for turn-by-turn directions.</em>
+          <div class="card">
+            <h2>How Reserving &amp; Moving In Works</h2>
+            <ol style="margin: 0; padding-left: 1.25rem; display: grid; gap: 0.55rem;">
+              <li><strong>Reach out:</strong> Call or text (260) 267-5391, email us, or message us on Facebook to join the waitlist or ask about space.</li>
+              <li><strong>Visit the barn:</strong> Come see the barn in person before signing.</li>
+              <li><strong>Sign the agreement:</strong> Storage agreements can be signed electronically. We collect your name, phone, email, mailing address, emergency contact, vehicle description, VIN, license plate, and active insurance info.</li>
+              <li><strong>Move in:</strong> Bring your first month's rent (no move-in fee) and leave a key or fob with the owner so your vehicle can be moved if needed.</li>
+            </ol>
+          </div>
+
+          <div class="directions-box">
+            <h3 style="margin-bottom: 0.45rem;">Directions</h3>
+            <p style="margin-bottom: 0.5rem;"><strong>595 E 900 N, Huntington, IN 46750</strong> — on 900 N, a few minutes outside Roanoke, IN.</p>
+            <p data-config="directionsNote" style="margin-bottom: 0; color: var(--color-text-muted); font-size: 0.94rem;">
+              Highway and landmark directions coming soon. Call or text (260) 267-5391 before you head over.
             </p>
           </div>
         </div>
@@ -170,12 +183,20 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 data-config="businessName">[BUSINESS NAME]</h3>
-          <p data-config="tagline">Clean, secure, and affordable self-storage for your home or business.</p>
+          <div class="footer-brand">
+            <div class="footer-logo-wrap">
+              <img src="assets/logo-square-cropped.png" alt="Stoker Storage logo">
+            </div>
+            <div>
+              <h3 data-config="businessName" style="margin-bottom: 0.35rem;">Stoker Storage</h3>
+              <p style="margin-bottom: 0;">Heated indoor vehicle storage just outside Roanoke, Indiana.</p>
+            </div>
+          </div>
           <p>
-            <span data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span><br>
-            Phone: <a href="tel:" data-config-tel>[PHONE]</a><br>
-            Email: <a href="mailto:" data-config-email>[EMAIL]</a>
+            <span data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span><br>
+            Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a><br>
+            Email: <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a><br>
+            <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Follow &amp; message us on Facebook</a>
           </p>
         </div>
 
@@ -183,29 +204,29 @@
           <h3>Quick Links</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="units.html">Units &amp; Prices</a></li>
+            <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="faq.html">Frequently Asked Questions</a></li>
-            <li><a href="contact.html">Contact &amp; Reservations</a></li>
+            <li><a href="contact.html">Join Waitlist / Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h3>Hours</h3>
+          <h3>Visits &amp; Access</h3>
           <p>
-            <strong>Office Hours:</strong><br>
-            <span data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+            <strong>Office:</strong><br>
+            <span data-config="officeHours">No staffed office — call, text, email, or message us on Facebook</span>
           </p>
           <p>
-            <strong>Gate Access Hours:</strong><br>
-            <span data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+            <strong>Barn Access:</strong><br>
+            <span data-config="accessNote">By appointment</span>
           </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="current-year">2026</span> <span data-config="businessName">[BUSINESS NAME]</span>. All rights reserved.</span>
-        <span>Month-to-month self-storage in <span data-config="serviceArea">[CITY / AREA]</span></span>
+        <span>&copy; <span id="current-year">2026</span> <span data-config="legalName">Stoker Storage LLC</span>. All rights reserved.</span>
+        <span>Heated indoor vehicle storage just outside Roanoke, Indiana</span>
       </div>
     </div>
   </footer>

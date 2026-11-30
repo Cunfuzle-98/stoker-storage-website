@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[BUSINESS NAME] — Clean, Secure Self-Storage</title>
-  <meta name="description" content="Affordable, secure, and convenient self-storage units with flexible month-to-month leases.">
+  <title>Stoker Storage — Heated Indoor Vehicle Storage Just Outside Roanoke, IN</title>
+  <meta name="description" content="Heated indoor vehicle storage for cars and trucks in a shared 60x100 pole barn just outside Roanoke, Indiana. Join the 2026–27 waitlist.">
+  <meta property="og:title" content="Stoker Storage — Heated Indoor Vehicle Storage">
+  <meta property="og:description" content="Family-run heated indoor pole barn storage for cars and trucks just outside Roanoke, Indiana.">
+  <meta property="og:image" content="assets/logo-square-cropped.png">
+  <link rel="icon" type="image/png" href="assets/logo-square-cropped.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -12,23 +16,18 @@
 
   <div class="top-bar">
     <div class="container top-bar-inner">
-      <span>Gate Access: <strong data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</strong></span>
-      <span>Call us: <a href="tel:" data-config-tel>[PHONE]</a></span>
+      <span data-config="locationSummary">On 900 N, a few minutes outside Roanoke, IN</span>
+      <span class="top-bar-links">
+        <span>Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a></span>
+        <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Facebook</a>
+      </span>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 10L12 3l9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
-            <path d="M8 22V12h8v10"></path>
-            <path d="M8 15h8"></path>
-            <path d="M8 18h8"></path>
-          </svg>
-        </span>
-        <span data-config="businessName">[BUSINESS NAME]</span>
+        <img class="brand-logo" src="assets/logo-horizontal-cropped.png" alt="Stoker Storage">
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -43,10 +42,10 @@
       <nav aria-label="Main navigation">
         <ul id="primary-nav" class="nav-links">
           <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="units.html">Units &amp; Prices</a></li>
+          <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html" class="nav-cta">Reserve / Contact</a></li>
+          <li><a href="contact.html" class="nav-cta">Join Waitlist</a></li>
         </ul>
       </nav>
     </div>
@@ -56,87 +55,177 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Serving <span data-config="serviceArea">[CITY / AREA]</span></span>
-          <h1>Simple, Secure Self-Storage Right When You Need It</h1>
-          <p data-config="tagline">Clean, secure, and affordable self-storage for your home or business.</p>
+          <span class="eyebrow">Just Outside Roanoke, Indiana</span>
+          <h1>Heated Indoor Vehicle Storage — Simple, Local, Family-Run</h1>
+          <p>
+            Store your car or truck inside our shared, heated 60&times;100 pole barn with a concrete floor on 900 N.
+            Fair per-vehicle pricing, a plain signed agreement, and an owner you can actually reach.
+          </p>
+          <div class="hero-status-pill" data-config="seasonStatus">
+            All heated indoor spots are pending for the 2026–27 season. Waitlist open — cars and trucks first.
+          </div>
           <div class="btn-group">
-            <a class="btn btn-primary" href="contact.html">Reserve a Unit</a>
-            <a class="btn btn-outline-light" href="units.html">View Unit Sizes &amp; Prices</a>
+            <a class="btn btn-primary" href="contact.html">Join the Waitlist</a>
+            <a class="btn btn-outline-light" href="spaces.html">Spaces &amp; Pricing</a>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Facility highlights">
-          <h2>Why Store With <span data-config="businessName">[BUSINESS NAME]</span>?</h2>
-          <ul class="hero-card-list">
-            <li>
-              <span class="check-badge" aria-hidden="true">&#10003;</span>
-              <span><strong>Electronic Gate Access:</strong> Personal PIN code entry with bright perimeter lighting and security cameras.</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">&#10003;</span>
-              <span><strong>Convenient Drive-Up Units:</strong> Pull your car, van, or moving truck right up to your unit door.</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">&#10003;</span>
-              <span><strong>Month-to-Month Flexibility:</strong> No long-term lock-ins — rent for a month, a season, or a year.</span>
-            </li>
-            <li>
-              <span class="check-badge" aria-hidden="true">&#10003;</span>
-              <span><strong>Friendly Local Support:</strong> Real people right here at <span data-config="streetAddress">[ADDRESS]</span>.</span>
-            </li>
-          </ul>
-          <a class="btn btn-secondary" href="contact.html" style="width: 100%;">Request Availability</a>
-        </aside>
+        <figure class="hero-photo-card" style="margin: 0;">
+          <img src="assets/barn-wide-blurred.jpg" alt="Inside the heated 60 by 100 pole barn at Stoker Storage with stored cars and trucks on a concrete floor">
+          <figcaption class="hero-photo-caption">
+            <h2>One Shared, Heated 60&times;100 Pole Barn</h2>
+            <p>Concrete floor, drive-in access by appointment, battery tender outlets, and security cameras on site. Indoor cars and trucks from $40/month this season.</p>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
+        <div class="notice" role="note">
+          <strong>2026–27 Season Update:</strong> All heated indoor spots are currently pending for the 2026–27 season.
+          Our waitlist is open — cars and trucks come first. Call or text
+          <a href="tel:2602675391" data-config-tel>(260) 267-5391</a> or <a href="contact.html">join the waitlist</a>.
+        </div>
+
+        <figure class="media-placeholder" style="margin-bottom: 2.5rem;">
+          <img src="assets/all-spots-pending.png" alt="All heated indoor spots are pending for the 2026–27 season — join the waitlist" class="optional-media" loading="lazy">
+          <figcaption class="media-fallback media-fallback-only">
+            <strong>Waitlist Open for 2026–27:</strong> All heated indoor spots are pending this season, with cars and trucks given priority on the waitlist.
+            <span style="display: block; font-size: 0.85rem; margin-top: 0.25rem;">(Seasonal banner image placeholder: <code>assets/all-spots-pending.png</code>)</span>
+          </figcaption>
+        </figure>
+
         <div class="section-header centered">
-          <span class="eyebrow">Welcome</span>
-          <h2>Room for What Matters — Without the Hassle</h2>
-          <!-- EDIT HERE: Replace this short intro with a few sentences about your facility -->
+          <span class="eyebrow">How It Works</span>
+          <h2>Shared Heated Barn Storage — Priced Per Vehicle</h2>
           <p class="lead">
-            Whether you are moving homes, clearing out the garage, remodeling, or storing business inventory,
-            <span data-config="businessName">[BUSINESS NAME]</span> gives you clean, dry, well-maintained storage units
-            at straightforward monthly rates.
+            Stoker Storage is an open heated pole barn for vehicle storage, not individual stalls or retail warehousing.
+            You drive your vehicle in and out by appointment, with zero move-in fees.
           </p>
         </div>
 
         <div class="grid-3">
           <article class="card">
             <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="11" width="18" height="11" rx="2"></rect>
-                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10L12 3l9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
+                <path d="M9 22V12h6v10"></path>
               </svg>
             </div>
-            <h3>Protected &amp; Well-Lit</h3>
-            <p>Fenced facility with personalized gate codes, dusk-to-dawn lighting, and regular property walk-throughs for peace of mind.</p>
+            <h3>Heated 60&times;100 Barn</h3>
+            <p>
+              One heated indoor pole barn with a concrete floor just outside Roanoke. Vehicles drive in and out under their own power.
+            </p>
           </article>
 
           <article class="card">
             <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Battery Tender Outlets</h3>
+            <p>
+              Outlets are available for customer-supplied battery tenders (bring your own tender and an outdoor-rated cord). Barn cats are on site for rodent control, so a car cover is recommended.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="9"></circle>
                 <polyline points="12 7 12 12 15 15"></polyline>
               </svg>
             </div>
-            <h3>Easy Daily Access</h3>
-            <p>Access your belongings on your schedule. Gate hours are <span data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>.</p>
+            <h3>Access by Appointment</h3>
+            <p>
+              No staffed office — reach out by phone, text, email, or Facebook to visit the barn before signing or to schedule access to your vehicle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container grid-2" style="align-items: center;">
+        <div>
+          <span class="eyebrow">Facility &amp; Security</span>
+          <h2>Straightforward Care for Your Vehicle</h2>
+          <p>
+            We keep our setup simple and honest so you know exactly what to expect before you park with us.
+          </p>
+          <ul class="check-list">
+            <li>
+              <span class="check-badge" aria-hidden="true">&#10003;</span>
+              <span><strong>Security cameras on site</strong> (cameras are not continuously monitored).</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">&#10003;</span>
+              <span><strong>Shared open barn space:</strong> customers leave a key or fob with the owner so vehicles can be moved if needed.</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">&#10003;</span>
+              <span><strong>No move-in or admin fee:</strong> first month's rent is due at signing, with simple monthly or prepaid options.</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">&#10003;</span>
+              <span><strong>Direct local owners:</strong> Chase Stoker and Emma Joann Stoker at 595 E 900 N, Huntington, IN.</span>
+            </li>
+          </ul>
+          <div class="btn-group">
+            <a class="btn btn-secondary" href="spaces.html">See Spaces &amp; Pricing</a>
+            <a class="btn btn-outline" href="faq.html">Read the FAQ</a>
+          </div>
+        </div>
+
+        <figure class="media-placeholder">
+          <img src="assets/barn-camera.jpg" alt="Security camera inside the Stoker Storage barn" class="optional-media" loading="lazy">
+          <figcaption class="media-fallback">
+            <strong>Security Cameras On Site</strong><br>
+            Security cameras cover the barn (not continuously monitored).
+            <span class="media-fallback-only" style="display: block; font-size: 0.85rem; margin-top: 0.35rem;">(Facility photo placeholder: <code>assets/barn-camera.jpg</code>)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Per-Vehicle Pricing</span>
+          <h2>Simple Rates, No Hidden Fees</h2>
+          <p class="lead">
+            Spaces are priced per vehicle. All heated indoor spots are pending for the 2026–27 season — join the waitlist and we will follow up as space opens.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="badge badge-accent">Introductory Rate</span>
+            <h3 style="margin-top: 0.75rem;">Indoor Car or Truck</h3>
+            <p class="price-highlight">From $40/mo</p>
+            <p class="price-note">Introductory pricing, this season only</p>
+            <p>Heated indoor barn storage on a concrete floor. Cars and trucks get first priority on the waitlist.</p>
+            <a class="btn btn-outline btn-sm" href="contact.html?space=car-truck">Join Car/Truck Waitlist</a>
           </article>
 
           <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="1" y="3" width="15" height="13" rx="2"></rect>
-                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
-                <circle cx="5.5" cy="18.5" r="2.5"></circle>
-                <circle cx="18.5" cy="18.5" r="2.5"></circle>
-              </svg>
-            </div>
-            <h3>Wide Drive Aisles</h3>
-            <p>Spacious lanes designed for cars, pickup trucks, and moving vans so loading and unloading is quick and stress-free.</p>
+            <span class="badge">Case by Case</span>
+            <h3 style="margin-top: 0.75rem;">Indoor Boat</h3>
+            <p class="price-highlight">~$3 / foot</p>
+            <p class="price-note">Roughly $80–$90/month</p>
+            <p>Full on bigger items (boats, RVs, campers, trailers) for this season — reach out to be kept in mind for next season.</p>
+            <a class="btn btn-outline btn-sm" href="contact.html?space=boat">Ask About Future Space</a>
+          </article>
+
+          <article class="card">
+            <span class="badge">Prepay Special</span>
+            <h3 style="margin-top: 0.75rem;">Multi-Month Prepay &amp; Outdoor</h3>
+            <p class="price-highlight">Discounted Total</p>
+            <p class="price-note">Agreed in writing</p>
+            <p>Prepay multiple months at an agreed discount (honored at the rate paid). Outdoor parking is also offered — pricing coming soon.</p>
+            <a class="btn btn-outline btn-sm" href="spaces.html">View All Pricing Details</a>
           </article>
         </div>
       </div>
@@ -144,50 +233,15 @@
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-header">
-          <span class="eyebrow">Popular Sizes</span>
-          <h2>Find the Right Fit for Your Stuff</h2>
-          <p class="lead">From a few seasonal boxes to the contents of a multi-bedroom home, we offer practical sizes to fit your budget. (Sample prices shown below — see full table for details.)</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card">
-            <span class="badge">Small</span>
-            <h3 style="margin-top: 0.75rem;">5 &times; 5 &amp; 5 &times; 10 Units</h3>
-            <p>Great for boxes, holiday decorations, bikes, dorm furniture, or the contents of a small studio.</p>
-            <p><strong>Starting at $49/mo</strong> <span class="price-tag-note" style="display:inline;">(sample price)</span></p>
-            <a class="btn btn-outline btn-sm" href="units.html">Compare Small Units</a>
-          </article>
-
-          <article class="card">
-            <span class="badge badge-popular">Most Popular</span>
-            <h3 style="margin-top: 0.75rem;">10 &times; 10 &amp; 10 &times; 15 Units</h3>
-            <p>Fits furniture, appliances, and boxes from a 1–3 bedroom apartment or home, or small business stock.</p>
-            <p><strong>Starting at $119/mo</strong> <span class="price-tag-note" style="display:inline;">(sample price)</span></p>
-            <a class="btn btn-outline btn-sm" href="units.html">Compare Medium Units</a>
-          </article>
-
-          <article class="card">
-            <span class="badge">Large</span>
-            <h3 style="margin-top: 0.75rem;">10 &times; 20 &amp; 10 &times; 30 Units</h3>
-            <p>Comparable to a 1-car or 2-car garage. Ideal for full household moves, vehicles, or contractor gear.</p>
-            <p><strong>Starting at $199/mo</strong> <span class="price-tag-note" style="display:inline;">(sample price)</span></p>
-            <a class="btn btn-outline btn-sm" href="units.html">Compare Large Units</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
         <div class="cta-band">
           <div>
-            <h2>Ready to Reserve Your Storage Unit?</h2>
-            <p>Have a quick question about unit sizes or current availability? Reach out today — we are happy to help you pick the right space.</p>
+            <h2>Want to Join the Waitlist or Visit the Barn?</h2>
+            <p>Call or text (260) 267-5391, email us, or message us on Facebook. We are happy to show you the barn before you sign anything.</p>
           </div>
           <div class="btn-group">
-            <a class="btn btn-primary" href="contact.html">Contact / Reserve Now</a>
-            <a class="btn btn-outline-light" href="tel:" data-config-tel>[PHONE]</a>
+            <a class="btn btn-primary" href="contact.html">Join the Waitlist</a>
+            <a class="btn btn-outline-light" href="tel:2602675391" data-config-tel>(260) 267-5391</a>
+            <a class="btn btn-outline-light" href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Facebook</a>
           </div>
         </div>
       </div>
@@ -198,12 +252,20 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 data-config="businessName">[BUSINESS NAME]</h3>
-          <p data-config="tagline">Clean, secure, and affordable self-storage for your home or business.</p>
+          <div class="footer-brand">
+            <div class="footer-logo-wrap">
+              <img src="assets/logo-square-cropped.png" alt="Stoker Storage logo">
+            </div>
+            <div>
+              <h3 data-config="businessName" style="margin-bottom: 0.35rem;">Stoker Storage</h3>
+              <p style="margin-bottom: 0;">Heated indoor vehicle storage just outside Roanoke, Indiana.</p>
+            </div>
+          </div>
           <p>
-            <span data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span><br>
-            Phone: <a href="tel:" data-config-tel>[PHONE]</a><br>
-            Email: <a href="mailto:" data-config-email>[EMAIL]</a>
+            <span data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span><br>
+            Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a><br>
+            Email: <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a><br>
+            <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Follow &amp; message us on Facebook</a>
           </p>
         </div>
 
@@ -211,29 +273,29 @@
           <h3>Quick Links</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="units.html">Units &amp; Prices</a></li>
+            <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="faq.html">Frequently Asked Questions</a></li>
-            <li><a href="contact.html">Contact &amp; Reservations</a></li>
+            <li><a href="contact.html">Join Waitlist / Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h3>Hours</h3>
+          <h3>Visits &amp; Access</h3>
           <p>
-            <strong>Office Hours:</strong><br>
-            <span data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+            <strong>Office:</strong><br>
+            <span data-config="officeHours">No staffed office — call, text, email, or message us on Facebook</span>
           </p>
           <p>
-            <strong>Gate Access Hours:</strong><br>
-            <span data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+            <strong>Barn Access:</strong><br>
+            <span data-config="accessNote">By appointment</span>
           </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="current-year">2026</span> <span data-config="businessName">[BUSINESS NAME]</span>. All rights reserved.</span>
-        <span>Month-to-month self-storage in <span data-config="serviceArea">[CITY / AREA]</span></span>
+        <span>&copy; <span id="current-year">2026</span> <span data-config="legalName">Stoker Storage LLC</span>. All rights reserved.</span>
+        <span>Heated indoor vehicle storage just outside Roanoke, Indiana</span>
       </div>
     </div>
   </footer>

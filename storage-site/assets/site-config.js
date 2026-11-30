@@ -1,26 +1,23 @@
 /* ==========================================================================
-   BUSINESS INFORMATION — EDIT THIS ONE FILE TO UPDATE ALL PAGES
+   STOKER STORAGE — SHARED BUSINESS INFORMATION
    ==========================================================================
-   Replace the text inside the quotation marks ("...") with your real details.
-   Keep the quotation marks and commas intact!
-
-   Example:
-     businessName: "Oak Creek Self Storage",
-     phone: "(555) 234-5678",
+   Edit this one file to update shared contact details and labels across
+   every page. Keep quotation marks and commas intact.
    ========================================================================== */
 
 window.SITE_CONFIG = {
-  businessName: "[BUSINESS NAME]",
-  tagline: "Clean, secure, and affordable self-storage for your home or business.",
-  phone: "[PHONE]",
-  email: "[EMAIL]",
-  streetAddress: "[ADDRESS]",
-  cityStateZip: "[CITY, STATE ZIP]",
-  fullAddress: "[ADDRESS], [CITY, STATE ZIP]",
-  officeHours: "[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]",
-  accessHours: "[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]",
-  serviceArea: "[CITY / AREA]",
-  yearFounded: "[YEAR FOUNDED]",
-  ownerName: "[OWNER NAME]",
-  directionsNote: "[DIRECTIONS — e.g., Located 2 miles off Highway 10, right next to Main Street Market.]"
+  businessName: "Stoker Storage",
+  legalName: "Stoker Storage LLC",
+  owners: "Chase Stoker and Emma Joann Stoker",
+  phone: "(260) 267-5391",
+  email: "chase@stokerstorage.com",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61577421077853",
+  streetAddress: "595 E 900 N",
+  cityStateZip: "Huntington, IN 46750",
+  fullAddress: "595 E 900 N, Huntington, IN 46750",
+  locationSummary: "On 900 N, a few minutes outside Roanoke, IN",
+  officeHours: "No staffed office — call, text, email, or message us on Facebook",
+  accessNote: "By appointment",
+  directionsNote: "Highway and landmark directions coming soon. Call or text (260) 267-5391 before you head over.",
+  seasonStatus: "All heated indoor spots are pending for the 2026–27 season. Waitlist open — cars and trucks first."
 };

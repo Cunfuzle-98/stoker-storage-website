@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — [BUSINESS NAME]</title>
-  <meta name="description" content="Learn about [BUSINESS NAME], our locally owned self-storage facility, hours, and location.">
+  <title>About Us — Stoker Storage</title>
+  <meta name="description" content="Learn about Stoker Storage, a family-run heated indoor vehicle storage barn just outside Roanoke, Indiana.">
+  <meta property="og:title" content="About Us — Stoker Storage">
+  <meta property="og:description" content="Family-run heated indoor pole barn storage for cars and trucks just outside Roanoke, Indiana.">
+  <meta property="og:image" content="assets/logo-square-cropped.png">
+  <link rel="icon" type="image/png" href="assets/logo-square-cropped.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -12,23 +16,18 @@
 
   <div class="top-bar">
     <div class="container top-bar-inner">
-      <span>Gate Access: <strong data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</strong></span>
-      <span>Call us: <a href="tel:" data-config-tel>[PHONE]</a></span>
+      <span data-config="locationSummary">On 900 N, a few minutes outside Roanoke, IN</span>
+      <span class="top-bar-links">
+        <span>Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a></span>
+        <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Facebook</a>
+      </span>
     </div>
   </div>
 
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 10L12 3l9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
-            <path d="M8 22V12h8v10"></path>
-            <path d="M8 15h8"></path>
-            <path d="M8 18h8"></path>
-          </svg>
-        </span>
-        <span data-config="businessName">[BUSINESS NAME]</span>
+        <img class="brand-logo" src="assets/logo-horizontal-cropped.png" alt="Stoker Storage">
       </a>
 
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -43,10 +42,10 @@
       <nav aria-label="Main navigation">
         <ul id="primary-nav" class="nav-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="units.html">Units &amp; Prices</a></li>
+          <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
           <li><a href="about.html" aria-current="page">About</a></li>
           <li><a href="faq.html">FAQ</a></li>
-          <li><a href="contact.html" class="nav-cta">Reserve / Contact</a></li>
+          <li><a href="contact.html" class="nav-cta">Join Waitlist</a></li>
         </ul>
       </nav>
     </div>
@@ -55,9 +54,9 @@
   <main id="main-content">
     <section class="page-header">
       <div class="container">
-        <span class="eyebrow">Locally Owned &amp; Operated</span>
-        <h1>About <span data-config="businessName">[BUSINESS NAME]</span></h1>
-        <p>Dependable storage backed by friendly, personal service in <span data-config="serviceArea">[CITY / AREA]</span>.</p>
+        <span class="eyebrow">Local &amp; Family-Run</span>
+        <h1>About <span data-config="businessName">Stoker Storage</span></h1>
+        <p>Heated indoor vehicle storage just outside Roanoke, Indiana, owned and run by Chase Stoker and Emma Joann Stoker.</p>
       </div>
     </section>
 
@@ -65,50 +64,51 @@
       <div class="container grid-2">
         <div>
           <span class="eyebrow">Our Story</span>
-          <h2>Built for Neighbors Who Just Want Simple Storage</h2>
+          <h2>Simple Vehicle Storage From Neighbors You Can Reach</h2>
 
-          <!-- EDIT HERE: Replace these placeholder paragraphs with your real business story -->
+          <!-- DRAFT STORY — owner approval pending (noted in storage-site/README.md) -->
           <p>
-            Founded in <strong data-config="yearFounded">[YEAR FOUNDED]</strong> by <strong data-config="ownerName">[OWNER NAME]</strong>,
-            <span data-config="businessName">[BUSINESS NAME]</span> was started with a straightforward goal: give families and small
-            businesses in <span data-config="serviceArea">[CITY / AREA]</span> a clean, secure, and fairly priced place to store
-            their belongings without confusing contracts or surprise rate hikes.
+            Stoker Storage is a family-run storage barn just outside Roanoke, Indiana. We offer heated indoor storage in a
+            60&times;100 pole barn with a concrete floor, with a focus on cars and trucks. It's a shared open barn, not
+            separate stalls, so we keep things simple: fair prices, a signed agreement, and an owner you can actually reach.
           </p>
           <p>
-            [PLACEHOLDER STORY PARAGRAPH — Tell visitors a little about why you opened the facility, what makes your property
-            stand out (for example: freshly paved aisles, pest-controlled units, on-site management, or easy highway access),
-            and how you take care of your tenants.]
-          </p>
-          <p>
-            When you call or stop by, you speak directly with the people who maintain the property every day. We take pride in
-            keeping every hallway, driveway, and unit spotless and ready when you arrive.
+            We operate as <strong data-config="legalName">Stoker Storage LLC</strong>, owned by
+            <strong data-config="owners">Chase Stoker and Emma Joann Stoker</strong>. There is no corporate call center
+            or staffed storefront — when you call, text, email, or message us on Facebook, you talk directly with us, and
+            we invite you to visit the barn in person before signing anything.
           </p>
         </div>
 
         <aside class="card">
-          <h3>Hours &amp; Location</h3>
+          <h3>Location &amp; Contact</h3>
           <ul class="info-list">
             <li>
-              <span class="info-label">Facility Address</span>
-              <span class="info-value" data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span>
+              <span class="info-label">Barn Address</span>
+              <span class="info-value" data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span>
+            </li>
+            <li>
+              <span class="info-label">Area</span>
+              <span class="info-value" style="font-weight: 400; color: var(--color-text);" data-config="locationSummary">On 900 N, a few minutes outside Roanoke, IN</span>
             </li>
             <li>
               <span class="info-label">Directions</span>
-              <span class="info-value" style="font-weight: 400; color: var(--color-text);" data-config="directionsNote">[DIRECTIONS — e.g., Located 2 miles off Highway 10, right next to Main Street Market.]</span>
+              <span class="info-value" style="font-weight: 400; color: var(--color-text);" data-config="directionsNote">Highway and landmark directions coming soon. Call or text (260) 267-5391 before you head over.</span>
             </li>
             <li>
-              <span class="info-label">Office Hours</span>
-              <span class="info-value" data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+              <span class="info-label">Office</span>
+              <span class="info-value" style="font-weight: 400; color: var(--color-text);" data-config="officeHours">No staffed office — call, text, email, or message us on Facebook</span>
             </li>
             <li>
-              <span class="info-label">Gate Access Hours</span>
-              <span class="info-value" data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+              <span class="info-label">Barn Access</span>
+              <span class="info-value" data-config="accessNote">By appointment</span>
             </li>
             <li>
-              <span class="info-label">Phone &amp; Email</span>
+              <span class="info-label">Call or Text &middot; Email &middot; Facebook</span>
               <span class="info-value">
-                <a href="tel:" data-config-tel>[PHONE]</a> &middot;
-                <a href="mailto:" data-config-email>[EMAIL]</a>
+                <a href="tel:2602675391" data-config-tel>(260) 267-5391</a> &middot;
+                <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a> &middot;
+                <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Facebook</a>
               </span>
             </li>
           </ul>
@@ -118,24 +118,50 @@
 
     <section class="section section-alt">
       <div class="container">
-        <div class="section-header centered">
-          <span class="eyebrow">What You Can Expect</span>
-          <h2>Our Promise to Every Tenant</h2>
+        <div class="section-header">
+          <span class="eyebrow">The Barn</span>
+          <h2>What to Expect at Stoker Storage</h2>
+          <p class="lead">Plain facts about the barn so there are no surprises when you bring your vehicle in.</p>
         </div>
 
-        <div class="grid-3">
+        <div class="grid-3" style="margin-bottom: 2rem;">
           <article class="card">
-            <h3>Clean &amp; Dry Units</h3>
-            <p>Every unit is swept, inspected, and weather-checked before a new tenant moves in.</p>
+            <h3>60&times;100 Heated Pole Barn</h3>
+            <p>
+              One heated indoor building with a concrete floor. It is heated indoor storage — not air-conditioned or humidity-regulated — and it is a shared open space rather than enclosed rooms.
+            </p>
           </article>
+
           <article class="card">
-            <h3>Honest Pricing</h3>
-            <p>Clear month-to-month agreements with straightforward billing and no hidden administrative traps.</p>
+            <h3>Practical Vehicle Setup</h3>
+            <p>
+              Vehicles drive in and out under their own power (anything that cannot move on its own is towed or winched at the customer's expense). Outlets are available for customer-supplied battery tenders with an outdoor-rated cord.
+            </p>
           </article>
+
           <article class="card">
-            <h3>Responsive Local Care</h3>
-            <p>Need help with a gate code, switching unit sizes, or scheduling move-in? We are just a phone call away.</p>
+            <h3>Barn Cats &amp; Car Covers</h3>
+            <p>
+              We keep barn cats on site for rodent control, so we recommend putting a car cover over your vehicle. Customers also leave a key or fob so vehicles can be moved if needed.
+            </p>
           </article>
+        </div>
+
+        <div class="grid-2">
+          <figure class="media-placeholder">
+            <img src="assets/barn-wide-blurred.jpg" alt="Inside the 60 by 100 heated pole barn at Stoker Storage" loading="lazy">
+            <figcaption class="media-fallback">
+              <strong>Inside the 60&times;100 Heated Barn</strong> — Concrete floor and shared open indoor parking for cars and trucks.
+            </figcaption>
+          </figure>
+
+          <figure class="media-placeholder">
+            <img src="assets/barn-camera.jpg" alt="Security camera inside the Stoker Storage barn" class="optional-media" loading="lazy">
+            <figcaption class="media-fallback">
+              <strong>Security Cameras On Site</strong> — Cameras are installed at the barn (not continuously monitored).
+              <span class="media-fallback-only" style="display: block; font-size: 0.85rem; margin-top: 0.35rem;">(Facility photo placeholder: <code>assets/barn-camera.jpg</code>)</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -144,12 +170,12 @@
       <div class="container">
         <div class="cta-band">
           <div>
-            <h2>Come See the Facility for Yourself</h2>
-            <p>Stop by during office hours or contact us to check available units and reserve your space.</p>
+            <h2>Come See the Barn Before You Sign</h2>
+            <p>Reach out to join the 2026–27 waitlist or set up a quick visit at 595 E 900 N.</p>
           </div>
           <div class="btn-group">
-            <a class="btn btn-primary" href="units.html">View Units &amp; Prices</a>
-            <a class="btn btn-outline-light" href="contact.html">Get in Touch</a>
+            <a class="btn btn-primary" href="contact.html">Join the Waitlist</a>
+            <a class="btn btn-outline-light" href="spaces.html">Spaces &amp; Pricing</a>
           </div>
         </div>
       </div>
@@ -160,12 +186,20 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h3 data-config="businessName">[BUSINESS NAME]</h3>
-          <p data-config="tagline">Clean, secure, and affordable self-storage for your home or business.</p>
+          <div class="footer-brand">
+            <div class="footer-logo-wrap">
+              <img src="assets/logo-square-cropped.png" alt="Stoker Storage logo">
+            </div>
+            <div>
+              <h3 data-config="businessName" style="margin-bottom: 0.35rem;">Stoker Storage</h3>
+              <p style="margin-bottom: 0;">Heated indoor vehicle storage just outside Roanoke, Indiana.</p>
+            </div>
+          </div>
           <p>
-            <span data-config="fullAddress">[ADDRESS], [CITY, STATE ZIP]</span><br>
-            Phone: <a href="tel:" data-config-tel>[PHONE]</a><br>
-            Email: <a href="mailto:" data-config-email>[EMAIL]</a>
+            <span data-config="fullAddress">595 E 900 N, Huntington, IN 46750</span><br>
+            Call or text: <a href="tel:2602675391" data-config-tel>(260) 267-5391</a><br>
+            Email: <a href="mailto:chase@stokerstorage.com" data-config-email>chase@stokerstorage.com</a><br>
+            <a href="https://www.facebook.com/profile.php?id=61577421077853" data-config-facebook target="_blank" rel="noopener noreferrer">Follow &amp; message us on Facebook</a>
           </p>
         </div>
 
@@ -173,29 +207,29 @@
           <h3>Quick Links</h3>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="units.html">Units &amp; Prices</a></li>
+            <li><a href="spaces.html">Spaces &amp; Pricing</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="faq.html">Frequently Asked Questions</a></li>
-            <li><a href="contact.html">Contact &amp; Reservations</a></li>
+            <li><a href="contact.html">Join Waitlist / Contact</a></li>
           </ul>
         </div>
 
         <div>
-          <h3>Hours</h3>
+          <h3>Visits &amp; Access</h3>
           <p>
-            <strong>Office Hours:</strong><br>
-            <span data-config="officeHours">[OFFICE HOURS — e.g., Mon–Fri 9:00 AM – 5:00 PM, Sat 9:00 AM – 2:00 PM]</span>
+            <strong>Office:</strong><br>
+            <span data-config="officeHours">No staffed office — call, text, email, or message us on Facebook</span>
           </p>
           <p>
-            <strong>Gate Access Hours:</strong><br>
-            <span data-config="accessHours">[ACCESS HOURS — e.g., Daily 6:00 AM – 10:00 PM (7 days a week)]</span>
+            <strong>Barn Access:</strong><br>
+            <span data-config="accessNote">By appointment</span>
           </p>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="current-year">2026</span> <span data-config="businessName">[BUSINESS NAME]</span>. All rights reserved.</span>
-        <span>Month-to-month self-storage in <span data-config="serviceArea">[CITY / AREA]</span></span>
+        <span>&copy; <span id="current-year">2026</span> <span data-config="legalName">Stoker Storage LLC</span>. All rights reserved.</span>
+        <span>Heated indoor vehicle storage just outside Roanoke, Indiana</span>
       </div>
     </div>
   </footer>
