@@ -12,7 +12,7 @@ You can view the site right now without uploading anything:
 1. Open the `storage-site` folder on your computer.
 2. Double-click **`index.html`**.
 3. It will open in your normal web browser (Chrome, Edge, Safari, or Firefox).
-4. Click the navigation links at the top (`Home`, `Spaces & Prices`, `About`, `FAQ`, `Join the Waitlist`) to preview all five pages.
+4. Click the navigation links at the top (`Home`, `Spaces & Prices`, `About`, `FAQ`, `Contact`) to preview all five pages, or click **Join the Waitlist** to open the Google Form.
 
 > **Tip:** Whenever you save an edit to any file, switch back to your browser and press **Refresh** (`Ctrl+R` on Windows, `Cmd+R` on Mac) to see your change immediately.
 
@@ -47,7 +47,7 @@ You can view the site right now without uploading anything:
 - The primary waitlist is a **Google Form** whose responses go to the **Leads** sheet.
 - The `mailto:` form on `contact.html` ("Or email us") is kept as a backup for visitors who prefer email.
 - Key settings in `assets/site-config.js`:
-  - `waitlistFormUrl` — Google Form URL used for the primary waitlist button on `contact.html` and the waitlist buttons on `spaces.html`.
+  - `waitlistFormUrl` — Google Form URL used for the top-nav **Join the Waitlist** button on every page, the primary waitlist button on `contact.html`, and the waitlist buttons on `spaces.html`.
   - `waitlistFormSpaceEntryId` — Google Form entry ID (`entry.1182651989`) used to prefill the space selection (`Car/truck`, `Boat`, `Camper/RV/trailer`, `Personal items`, `Outdoor parking`).
   - `agreementUrl` — Customer agreement PDF export link.
   - `location` — General location (`Just outside Roanoke, IN`); the street address is intentionally omitted.
