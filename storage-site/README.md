@@ -24,7 +24,7 @@ You can view the site right now without uploading anything:
 | :--- | :--- |
 | `assets/site-config.js` | **Start here!** Business name, legal name, phone, email, general location (`location`), visit address note (`addressNote`), access note, Facebook link, customer agreement PDF link (`agreementUrl`), and Google Form waitlist keys (`waitlistFormUrl`, `waitlistFormSpaceEntryId`). Editing this ONE file updates every page. |
 | `index.html` | Home page (hero, waitlist notice, highlights, pricing at a glance). |
-| `spaces.html` | "Spaces & Prices" page. Storage is priced per vehicle or item. Waitlist buttons link directly to the prefilled Google Form. |
+| `spaces.html` | "Spaces & Prices" page. Storage is priced per vehicle or item. All waitlist and "Ask Us" buttons link directly to the prefilled Google Form. |
 | `about.html` | The business story and general location. |
 | `contact.html` | Primary Google Form waitlist button, direct contact options (call/text, Facebook, customer agreement PDF), and the backup email (`mailto:`) form ("Or email us"). |
 | `faq.html` | Frequently asked questions, using the owner's answers. |
@@ -47,7 +47,7 @@ You can view the site right now without uploading anything:
 - The primary waitlist is a **Google Form** whose responses go to the **Leads** sheet.
 - The `mailto:` form on `contact.html` ("Or email us") is kept as a backup for visitors who prefer email.
 - Key settings in `assets/site-config.js`:
-  - `waitlistFormUrl` — Google Form URL used for the top-nav **Join the Waitlist** button on every page, the primary waitlist button on `contact.html`, and the waitlist buttons on `spaces.html`.
+  - `waitlistFormUrl` — Google Form URL used for the top-nav **Join the Waitlist** button on every page and all **Join the Waitlist** / **Ask Us** buttons across `index.html`, `spaces.html`, `about.html`, and `contact.html`.
   - `waitlistFormSpaceEntryId` — Google Form entry ID (`entry.1182651989`) used to prefill the space selection (`Car/truck`, `Boat`, `Camper/RV/trailer`, `Personal items`, `Outdoor parking`).
   - `agreementUrl` — Customer agreement PDF export link.
   - `location` — General location (`Just outside Roanoke, IN`); the street address is intentionally omitted.
